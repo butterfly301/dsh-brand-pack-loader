@@ -1,5 +1,5 @@
 window.__ModuleLoader__.load({
-  id: '@fairyonthetree/pirate-brand',
+  id: 'dsh-brand-pack-loader',
   factory(require) {
     const { createElement: h, useSyncExternalStore } = require('react');
     const FIELDS = ['sidebarMark', 'heroMark', 'wordmark'];
