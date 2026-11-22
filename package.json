@@ -1,12 +1,26 @@
 {
   "name": "dsh-brand-pack-loader",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "type": "module",
   "description": "Registers validated SVG images in DSH brand slots from bundle row configuration.",
   "license": "MIT",
   "repository": {
     "type": "git",
     "url": "git+https://github.com/butterfly301/dsh-brand-pack-loader.git"
+  },
+  "homepage": "https://github.com/butterfly301/dsh-brand-pack-loader#readme",
+  "bugs": {
+    "url": "https://github.com/butterfly301/dsh-brand-pack-loader/issues"
+  },
+  "keywords": [
+    "deepseek-harness",
+    "dsh",
+    "dsh-plugin",
+    "brand",
+    "theme"
+  ],
+  "publishConfig": {
+    "access": "public"
   },
   "engines": {
     "dsh": ">=0.2.2-rc.5 <0.3.0"

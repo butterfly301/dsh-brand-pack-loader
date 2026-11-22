@@ -24,7 +24,9 @@ window.__ModuleLoader__.load({
         };
         const publish = (pack) => {
           current = pack ? Object.fromEntries(FIELDS.map(field => [field, imageOf(pack[field])])) : null;
-          for (const listener of [...listeners]) listener();
+          for (const listener of [...listeners]) {
+            try { listener(); } catch (error) { console.error('[brand-pack-loader] listener failed:', error); }
+          }
         };
 
         // Images remain in an img or CSS mask context. SVG is never inserted as
