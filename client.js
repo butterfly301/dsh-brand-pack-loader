@@ -29,8 +29,6 @@ window.__ModuleLoader__.load({
           }
         };
 
-        // Images remain in an img or CSS mask context. SVG is never inserted as
-        // document markup, so composites can contain embedded raster artwork.
         function BrandImage({ field, size, className, maxWidth }) {
           const pack = useSyncExternalStore(subscribe, snapshot);
           const image = pack?.[field];

@@ -1,6 +1,6 @@
 {
   "name": "dsh-brand-pack-loader",
-  "version": "0.1.2",
+  "version": "0.2.0",
   "type": "module",
   "description": "Registers validated SVG images in DSH brand slots from bundle row configuration.",
   "license": "MIT",
@@ -33,6 +33,7 @@
     "./package.json": "./package.json"
   },
   "files": [
+    "cordis.patch.yml",
     "index.js",
     "client.js",
     "locale",
@@ -49,6 +50,9 @@
         "@deepseek-ai/dsh-client-ui-settings",
         "@deepseek-ai/dsh-client-ui-brand-official"
       ]
+    },
+    "bundle": {
+      "patch": "./cordis.patch.yml"
     }
   }
 }
