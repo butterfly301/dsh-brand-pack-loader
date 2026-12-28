@@ -1,6 +1,6 @@
 {
   "name": "dsh-brand-pack-loader",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "type": "module",
   "description": "Registers validated SVG images in DSH brand slots from bundle row configuration.",
   "license": "MIT",
@@ -23,7 +23,7 @@
     "access": "public"
   },
   "engines": {
-    "dsh": ">=0.2.2-rc.5 <0.3.0"
+    "dsh": ">=0.2.2-rc.5 <0.3.0 || >=0.4.0-rc.1 <0.5.0-0"
   },
   "exports": {
     ".": "./index.js",
